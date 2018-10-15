@@ -6,7 +6,7 @@ Three techniques that Vegas employs to increase throughput and decrease losses
 2. Congestion Avoidance Mechanism
 3. Modified slow-start Mechanism
 
-### Congestion Avoidance Algorithm
+### Congestion Avoidance Mechanism
 Let BaseRTT to be the RTT of a segment when the connection is not congested. [commonly it is the RTT of the first segment sent by the connection].If we assume that we are not overflowing the connection, then the expected throughput is given by: <br> `Expected = WindowSize/BaseRTT` ,where the windowSize is the size of current congestion window [equal to number of bytes in transmit]. <br><br>
 Vegas also calculates the current Actual sending rate.This is done by recording the sending time for a distinguished
 segment, recording how many bytes are transmitted between the time that segment is sent and its acknowledgment is
