@@ -7,3 +7,7 @@
 ### Week 1 (October 10-16, 2018):
 - [x] Installed dce-linux-1.9
 - [x] Running sample scripts using DCE
+
+### Week 2 (October 17-23, 2018):
+- [x] Installed dce-linux-1.9
+- [x] Running sample scripts using DCE
