@@ -11,3 +11,6 @@
 ### Week 2 (October 17-23, 2018):
 - [x] Understanding code of Linux implementation of TCP Vegas
 - [x] Understanding code of ns3 implementation of TCP Vegas
+
+### Week 3 (October 24-30, 2018):
+- [x] Running dce-gfc-dumbbell on both linux and ns-3 linux
