@@ -14,3 +14,4 @@
 
 ### Week 3 (October 24-30, 2018):
 - [x] Running gfc-dumbbell on both linux and ns-3 linux
+- [x] Getting the graphs of cwnd and queue-size for both ns-3 and linux stack
