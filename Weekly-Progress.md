@@ -2,11 +2,12 @@
 ## Progress <br>
 ### Week 0 (October 3-9, 2018):
 - [x] Create Repository for this project
-- [x] Read TCP Vegas paper
+- [x] Read TCP Vegas paper.  [TCP Vegas summary](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Summary-of-TCP-Vegas)
 
 ### Week 1 (October 10-16, 2018):
 - [x] Installed dce-linux-dev
 - [x] Running sample scripts using DCE
+- [x] Consult Instructor/Mentor for start. [Link to mentor suggestions](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
 
 ### Week 2 (October 17-23, 2018):
 - [x] Understanding code of Linux implementation of TCP Vegas
