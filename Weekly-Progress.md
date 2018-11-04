@@ -7,9 +7,9 @@
 ### Week 1 (October 10-16, 2018):
 - [x] Installed dce-linux-dev
 - [x] Running sample scripts using DCE
-- [x] Consult Instructor/Mentor for start. [Link to mentor's suggestions](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
 
 ### Week 2 (October 17-23, 2018):
+- [x] Consult Instructor/Mentor for start. [Link to mentor's suggestions](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
 - [x] Understanding code of Linux implementation of TCP Vegas
 - [x] Understanding code of ns3 implementation of TCP Vegas
 
