@@ -16,3 +16,7 @@
 ### Week 3 (October 24-30, 2018):
 - [x] Running gfc-dumbbell on both linux and ns-3 stack.  [Steps to run](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Steps-to-run-a-topology)
 - [x] Getting the graphs of cwnd and queue-size for both ns-3 and linux stack
+
+### Week 4 (October 31-November 6,2018):
+- [x] Trying different configuration like router-router bandwidth and other parameters [SACK,FACK] to get a graph for 
+      queue size of ns-3 [which is coming initially to 0].
