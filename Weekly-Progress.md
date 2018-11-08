@@ -14,5 +14,5 @@
 - [x] Understanding code of ns3 implementation of TCP Vegas
 
 ### Week 3 (October 24-30, 2018):
-- [x] Running gfc-dumbbell on both linux and ns-3 stack  [Steps to run](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Steps-to-run-a-topology)
+- [x] Running gfc-dumbbell on both linux and ns-3 stack.  [Steps to run](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Steps-to-run-a-topology)
 - [x] Getting the graphs of cwnd and queue-size for both ns-3 and linux stack
