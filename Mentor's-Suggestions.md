@@ -5,3 +5,16 @@
 * Try running gfc-dumbbell topology on both ns-3 and linux stack and try to overlap their graphs for cwnd [congestion 
    window] and queue.
 
+#### This were the suggestion's made by mentor when we are not getting queue graph for ns-3 stack in gfc-dumbbell topology:
+* Sender to router and router to receiver bandwith = 10Mbps <br>
+  Router1 to Router2 bandwidth = 1 Mbps <br>
+  Reason: 150 Mbps is a very large value and 5 senders with TCP as TCP Vegas are not enough to create congestion and also 
+  TCP Vegas will not give the expected behaviour. That configuration will work for Data Center TCP but not for TCP Vegas.
+
+* Router1 to Router2:  Bandwith = 1Mbps <br>
+  Delay = 50ms <br>
+  End Hosts to Router: <br>
+  Bandwith = 10Mbps <br>
+  Delay = Same as before <br>
+  In this configuration the queue length for both the stacks is almost 0 and initial behavior of congestion window is 
+  also overlapping.
