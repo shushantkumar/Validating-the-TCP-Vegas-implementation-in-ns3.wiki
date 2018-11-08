@@ -18,5 +18,6 @@
 - [x] Getting the graphs of cwnd and queue-size for both ns-3 and linux stack
 
 ### Week 4 (October 31-November 6,2018):
-- [x] Trying different configuration like router-router bandwidth and other parameters [SACK,FACK] to get a graph for 
-      queue size of ns-3 [which is coming 0 only].
+- [x] Trying different configuration like router-router bandwidth and other parameters like SACK,FACK enabling to get a 
+graph for queue size of ns-3,which is coming 0 only. 
+[Different Configuration's tried](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
