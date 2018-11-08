@@ -19,4 +19,4 @@
 
 ### Week 4 (October 31-November 6,2018):
 - [x] Trying different configuration like router-router bandwidth and other parameters [SACK,FACK] to get a graph for 
-      queue size of ns-3 [which is coming initially to 0].
+      queue size of ns-3 [which is coming 0 only].
