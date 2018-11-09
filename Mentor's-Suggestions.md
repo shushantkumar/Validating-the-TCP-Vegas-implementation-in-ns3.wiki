@@ -25,4 +25,4 @@
 
 * Router1 to Router2: Bandwidth = 200Kbps <br>
   Rest same configuration<br>
-  The value of queue traces were generated in linux but in ns3 it still remained zero. The graphs also did not overlap with each other and were too different in terms of pattern and magnitude.
+  Results: The value of queue traces were generated in linux but in ns3 it still remained zero. The graphs also did not overlap with each other and were too different in terms of pattern and magnitude.
