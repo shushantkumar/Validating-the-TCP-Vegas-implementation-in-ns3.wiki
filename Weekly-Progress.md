@@ -21,3 +21,6 @@
 - [x] Trying different configuration like router-router bandwidth and other parameters like SACK,FACK enabling to get a 
 graph for queue size of ns-3,which is coming 0 only. 
 [Different Configuration's tried](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
+
+### Week 5 (November 7-13,2018):
+- [x] To prepare a document on project.
