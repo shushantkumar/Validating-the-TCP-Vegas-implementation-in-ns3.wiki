@@ -23,4 +23,6 @@ graph for queue size of ns-3,which is coming 0 only.
 [Different Configuration's tried](https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Mentor's-Suggestions)
 
 ### Week 5 (November 7-13,2018):
+- [x] To compare linux and ns-3 code of TCP Vegas and to find differences. 
+[View Differences] (https://github.com/shushantkumar/Validating-the-TCP-Vegas-implementation-in-ns3/wiki/Differences)
 - [x] To prepare a document on project.
