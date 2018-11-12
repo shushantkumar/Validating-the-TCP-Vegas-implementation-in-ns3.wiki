@@ -15,8 +15,7 @@ The line 271 of the Linux implementation of TCP Vegas contains the following lin
 The equivalent of the above mentioned piece of code in ns3 implementation of TCP vegas was missing.
 
 
-       `
-                
+               
 
   	
 
