@@ -14,6 +14,33 @@ The line 271 of the Linux implementation of TCP Vegas contains the following lin
 
 The equivalent of the above mentioned piece of code in ns3 implementation of TCP vegas was missing.
 
+*  The the way value of diff is calculated in Linux implementation of TCP Vegas is a little different than the ns3.
+   Linux code for diff calculation  :-
+                      
+                         rtt = vegas->minRTT;
+                         target_cwnd = (u64)tp->snd_cwnd * vegas->baseRTT;
+                         do_div(target_cwnd, rtt);								            
+                         diff = tp->snd_cwnd * (rtt-vegas->baseRTT) / vegas->baseRTT;	 
+
+   ns3 code for diff calculation :-
+
+                         double tmp = m_baseRtt.GetSeconds () / m_minRtt.GetSeconds ();
+                         targetCwnd = static_cast<uint32_t> (segCwnd * tmp);
+                         diff = segCwnd - targetCwnd;
+
+   In case of linux implementation of TCP Vegas, the value of diff by referring to the linux code can be written as, <br>
+
+                        `diff =    tp->snd_cwnd * (vegas->baseRTT  - vegas->baseRTT) / vegas->baseRTT; `
+
+   While in ns3 implementation of TCP Vegas, the value of diff can be inferred as,
+
+                         diff=   segCwnd  * (  m_minRtt.GetSeconds () -m_baseRtt.GetSeconds () ) / m_baseRtt.GetSeconds ()
+
+   The denominator value of diff in both linux and ns3 are different in one case it is baseRTT while in other it is 
+   minRTT.	
+
+
+
 
                
 
